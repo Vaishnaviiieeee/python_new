@@ -27,14 +27,14 @@ df = pd.read_csv("Sales.csv")
 
 # HANDELING MISSING VALUES
 
-date = {
-    "Name": ["Rohan","Harshita","Chitra","Rohan","Amey","Chitra"],
-    "Marks":[85,74,None,91,None,85],
-    "Attendance":[72,57,None,85,57,None]
-}
+# date = {
+#     "Name": ["Rohan","Harshita","Chitra","Rohan","Amey","Chitra"],
+#     "Marks":[85,74,None,91,None,85],
+#     "Attendance":[72,57,None,85,57,None]
+# }
 
 # df = pd.DataFrame(date)
-print(df.isnull())
+# print(df.isnull())
 # print(df.isnull().sum())
 
 # remove records containing missing values
@@ -42,6 +42,12 @@ print(df.isnull())
 # print(clean_df)
 
 # fill missing values
-df = ["Marks"].fillna(df["Marks"].mean())
-df["Attendance"].fillna(df["Attendance"].mean(), inplace=True)
-print(df)                       
+# df = ["Marks"].fillna(df["Marks"].mean())
+# df["Attendance"].fillna(df["Attendance"].mean(), inplace=True)
+# print(df)  
+
+# Bar char-product revenue
+# df.groupby("product")["Revenue"].sum().plot(kind="bar", title = "product revenue")
+
+# istogram
+sensor_data["Temperature"].plot(kind="hist", title = "Temperature variation")
