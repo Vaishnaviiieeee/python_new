@@ -99,14 +99,40 @@ a = np.arange(4)
 # print(a)
 # print(a+=100)
 
-l=[10,20,30,40]
+# l=[10,20,30,40]
 # print(l)
 # for i in l:
 #     l=i*10
 # print(l)     
 # print([i*10 for i in l])
 
-a = np.arange(4)
-b= np.array([10,10,20,20])
-print(a+b)
-print(a*b)
+# a = np.arange(4)
+# b= np.array([10,10,20,20])
+# print(a+b)
+# print(a*b)
+
+#   Boolean arrays
+# a = np.arange(4)
+# print(a)
+# print(a[[0,-1]])
+# print(a[[0],[-1])
+# print(a[[True,False,False,True]])
+# print(a[a>=2])
+# print(a>=2)
+# print(a[a>=2])
+# print(a.mean())
+# print(a[a>a.mean()])
+# print(a[~(a>a.mean())])
+# print(a[(a==0) | (a==1)])
+# print(a[(a<=2) & (a%2==0)])
+
+
+c = np.random.randint(100, size=(3,3))
+print(c)
+# print(c[np.array([
+#     [True, False, True],
+#     [False, True, False],
+#     [True, False, True]
+# ])])
+print(c>30)
+print(c[c>30])
