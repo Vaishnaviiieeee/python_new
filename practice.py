@@ -75,18 +75,38 @@ b = np.array([[1, 2, 3],
 # print(a.var())
 
 # Summary statistics
-b = np.array([[1,2,3],
-              [4,5,6],
-              [7,8,9]])
-print(b.sum())
-print(b.mean())
-print(b.std())
-print(b.var())
-print(b.sum(axis=0))
-print(b.sum(axis=1))
-print(b.mean(axis=0))
-print(b.mean(axis=1))
-print(b.std(axis=0))
-print(b.std(axis=1))
-print(b.var(axis=0))
-print(b.var(axis=1))
+# b = np.array([[1,2,3],
+#               [4,5,6],
+#               [7,8,9]])
+# print(b.sum())
+# print(b.mean())
+# print(b.std())
+# print(b.var())
+# print(b.sum(axis=0))
+# print(b.sum(axis=1))
+# print(b.mean(axis=0))
+# print(b.mean(axis=1))
+# print(b.std(axis=0))
+# print(b.std(axis=1))
+# print(b.var(axis=0))
+# print(b.var(axis=1))
+
+# Boardcasting and vectorized operations
+a = np.arange(4)
+# print(a)
+# print(a+10)
+# print(a*10)
+# print(a)
+# print(a+=100)
+
+l=[10,20,30,40]
+# print(l)
+# for i in l:
+#     l=i*10
+# print(l)     
+# print([i*10 for i in l])
+
+a = np.arange(4)
+b= np.array([10,10,20,20])
+print(a+b)
+print(a*b)
