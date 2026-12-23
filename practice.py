@@ -3,6 +3,7 @@
 # print(lst)
 
 import numpy as np
+import sys
 # # 1D ARRAY
 # print("\nThis is 1D array")
 # a = np.array([1, 2, 3, 4, 5,])
@@ -50,9 +51,9 @@ import numpy as np
 # print(a[::2])
 # print(a.dtype)
 
-b = np.array([[1, 2, 3],
-             [4, 5, 6],
-             [7, 8, 9]])
+# b = np.array([[1, 2, 3],
+#              [4, 5, 6],
+#              [7, 8, 9]])
 # print(b)
 # print(b.shape)
 # print(b.ndim)
@@ -92,7 +93,7 @@ b = np.array([[1, 2, 3],
 # print(b.var(axis=1))
 
 # Boardcasting and vectorized operations
-a = np.arange(4)
+# a = np.arange(4)
 # print(a)
 # print(a+10)
 # print(a*10)
@@ -127,12 +128,71 @@ a = np.arange(4)
 # print(a[(a<=2) & (a%2==0)])
 
 
-c = np.random.randint(100, size=(3,3))
-print(c)
+# c = np.random.randint(100, size=(3,3))
+# print(c)
 # print(c[np.array([
 #     [True, False, True],
 #     [False, True, False],
 #     [True, False, True]
 # ])])
-print(c>30)
-print(c[c>30])
+# print(c>30)
+# print(c[c>30])
+
+# Linear algebra
+# Size of objects in memory
+# print(sys.getsizeof(1))
+# print(sys.getsizeof (10**100))
+# print(np.dtype(int).itemsize)
+# print(sys.getsizeof([1]))
+# print(np.array([1]).nbytes)
+
+# l=list(range(1000))
+# print(l)
+
+# a = np.arange(1000)
+# print(a)
+
+# print(%time np.sum(a**2))
+# print(np.sum(a**2))
+
+# print(sum([x**2 for x in l]))
+
+# Some IMP functions:
+# RANDOM
+# print(np.random.random(size=2))
+# print(np.random.normal(size=2))
+# print(np.random.rand(2,4))
+
+# ARANGE
+# print(np.arange(10))
+# print(np.arange(5,10))
+# print(np.arange(0,1,.1))
+
+# LINSPACE
+# print(np.linspace(0,1,5))
+# print(np.linspace(0,1,15))
+# print(np.linspace(0,1,False))
+
+# ?RESHAPE
+# print(np.arange(10).reshape(2,5))
+# print(np.arange(10).reshape(5,2))
+
+# ZERO,ONES,EMPTY
+# print(np.zeros(5))
+# print(np.zeros((3,3)))
+# print(np.ones(5))
+# print(np.ones((3,3)))
+# print(np.empty(5))
+# print(np.empty((2,2)))
+
+# IDENTITY AND EYE
+print(np.identity(3))
+print(np.eye(3,3))
+print(np.eye(8,4))
+print(np.eye(8,4, k=1))
+print(np.eye(8,4, k=3))
+print("Hello world"[6])
+
+
+
+
